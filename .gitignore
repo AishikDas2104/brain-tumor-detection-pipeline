@@ -11,9 +11,7 @@ Thumbs.db
 data/
 dataset/
 datasets/
-brain_tumor_dataset/
-BrainTumorDataset/
-MRI_Dataset/
+Brain-Tumor-Detection-Dataset/
 images/
 raw_data/
 processed_data/
